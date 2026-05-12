@@ -1,0 +1,25 @@
+{
+  "name": "marketplace-backend",
+  "version": "1.0.0",
+  "description": "Source Code Marketplace - Medusa.js Backend",
+  "scripts": {
+    "dev": "medusa develop",
+    "build": "medusa build",
+    "start": "medusa start",
+    "seed": "medusa exec ./src/scripts/seed.ts"
+  },
+  "dependencies": {
+    "@medusajs/medusa": "^2.8.0",
+    "@medusajs/framework": "^2.8.0",
+    "@medusajs/admin-bundler": "^2.8.0",
+    "@medusajs/cache-redis": "^2.8.0",
+    "@medusajs/event-bus-redis": "^2.8.0",
+    "@medusajs/file-local": "^2.8.0",
+    "@medusajs/payment-stripe": "^2.8.0",
+    "pg": "^8.11.3"
+  },
+  "devDependencies": {
+    "@types/node": "^20",
+    "typescript": "^5.3.3"
+  }
+}
